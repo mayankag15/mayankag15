@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mayank Aggarwal"/>
+  <img src="assets/banner-graph.svg" width="100%" alt="Mayank Aggarwal"/>
 </p>
 
 <p align="center">
@@ -27,18 +27,18 @@ const mayank = {
 ### `> currently hacking on`
 
 <p>
-  <a href="https://github.com/mayankag15/kafka-lag-exporter"><img src="assets/card-kafka-lag-exporter.svg" width="49%" alt="kafka-lag-exporter"/></a>
-  <a href="https://github.com/mayankag15/semantic-code-search"><img src="assets/card-semantic-code-search.svg" width="49%" alt="semantic-code-search"/></a>
+  <a href="https://github.com/mayankag15/kafka-lag-exporter"><img src="assets/card-kafka-lag-exporter-v2.svg" width="49%" alt="kafka-lag-exporter"/></a>
+  <a href="https://github.com/mayankag15/semantic-code-search"><img src="assets/card-semantic-code-search-v2.svg" width="49%" alt="semantic-code-search"/></a>
 </p>
 <p>
-  <a href="https://github.com/mayankag15/agent-inspector"><img src="assets/card-agent-inspector.svg" width="49%" alt="agent-inspector"/></a>
-  <a href="https://github.com/mayankag15/cpp-jwt"><img src="assets/card-cpp-jwt.svg" width="49%" alt="cpp-jwt"/></a>
+  <a href="https://github.com/mayankag15/agent-inspector"><img src="assets/card-agent-inspector-v2.svg" width="49%" alt="agent-inspector"/></a>
+  <a href="https://github.com/mayankag15/cpp-jwt"><img src="assets/card-cpp-jwt-v2.svg" width="49%" alt="cpp-jwt"/></a>
 </p>
 
 ### `> toolbox`
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Java, TypeScript, JavaScript, Python, SQL, C++, Kafka, PySpark, Airflow, PostgreSQL, MongoDB, MySQL, React, Node.js, Express, Git, Microservices, HLD/LLD"/>
+  <img src="assets/stack-v2.svg" width="100%" alt="Java, TypeScript, JavaScript, Python, SQL, C++, Kafka, PySpark, Airflow, PostgreSQL, MongoDB, MySQL, React, Node.js, Express, Git, Microservices, HLD/LLD"/>
 </p>
 
 <p align="center"><sub>if you read this far, we should probably build something together</sub></p>
