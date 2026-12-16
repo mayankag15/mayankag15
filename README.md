@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:mayankaggarwal524@gmail.com"><img src="https://img.shields.io/badge/say_hi-mayankaggarwal524%40gmail.com-0d131c?style=for-the-badge&logo=gmail&logoColor=67e8f9&labelColor=0a0e14" alt="email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mayankag15&style=for-the-badge&color=0d131c&label=visitors" alt="visitors"/>
+  <a href="mailto:mayankaggarwal524@gmail.com"><img src="https://img.shields.io/badge/say_hi-mayankaggarwal524%40gmail.com-111213?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=111213" alt="email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mayankag15&style=for-the-badge&color=111213&label=visitors" alt="visitors"/>
 </p>
 
 ### `> ship ship ship!`
