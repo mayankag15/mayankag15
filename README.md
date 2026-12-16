@@ -1,24 +1,30 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mayank Aggarwal · software engineer · data pipelines, distributed systems, AI agents"/>
+  <img src="assets/hero.svg" width="100%" alt="Mayank Aggarwal"/>
 </p>
 
 <p align="center">
-  <a href="mailto:mayankaggarwal524@gmail.com"><img src="https://img.shields.io/badge/email-mayankaggarwal524%40gmail.com-0d131c?style=for-the-badge&logo=gmail&logoColor=67e8f9&labelColor=0a0e14" alt="email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mayankag15&style=for-the-badge&color=0d131c&label=profile+views" alt="profile views"/>
+  <a href="mailto:mayankaggarwal524@gmail.com"><img src="https://img.shields.io/badge/say_hi-mayankaggarwal524%40gmail.com-0d131c?style=for-the-badge&logo=gmail&logoColor=67e8f9&labelColor=0a0e14" alt="email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mayankag15&style=for-the-badge&color=0d131c&label=visitors" alt="visitors"/>
 </p>
 
-### `> about`
+### `> ship ship ship!`
 
-I like systems where data moves fast and has to stay correct: event streams, ETL pipelines, search, and consensus.
-CS undergrad at **MNIT Jaipur**, previously shipping data infrastructure at **Simpl** and internal tooling at **EY**.
+I build things that move data fast and (mostly) don't fall over. Streams, pipelines, search, agents.
+If it's slow, I want to know why. If it's broken, I've probably already opened the logs.
 
-```text
-Simpl, Bengaluru        Software Engineer Intern     Kafka consumers replicating 200K+ events/day into PostgreSQL
-                                                     PySpark ETL to S3 (JSON → Parquet), orchestrated on Airflow, 75% faster flow
-EY, New Delhi           Software Developer           Python tool migrating legacy data into Oracle Fusion ERP, 45% faster uploads
+Off the keyboard: want a net session? I can bowl you out or smash a helicopter six. Your pick.
+
+```ts
+const mayank = {
+  motto:      "ship ship ship!",
+  into:       ["event streams", "search", "agents that actually finish the job"],
+  debugging:  "console.log → regret → a real debugger",
+  askMeAbout: ["Kafka", "PySpark", "why your pipeline is slow"],
+  offline:    ["nets", "yorkers", "chasing helicopter sixes"],
+};
 ```
 
-### `> open source i'm working on`
+### `> currently hacking on`
 
 <p>
   <a href="https://github.com/mayankag15/kafka-lag-exporter"><img src="assets/card-kafka-lag-exporter.svg" width="49%" alt="kafka-lag-exporter"/></a>
@@ -29,18 +35,10 @@ EY, New Delhi           Software Developer           Python tool migrating legac
   <a href="https://github.com/mayankag15/cpp-jwt"><img src="assets/card-cpp-jwt.svg" width="49%" alt="cpp-jwt"/></a>
 </p>
 
-### `> stack`
+### `> toolbox`
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Java, TypeScript, JavaScript, Python, SQL, C++, Kafka, PySpark, Airflow, PostgreSQL, MongoDB, MySQL, React, Node.js, Express, Git, Microservices, HLD/LLD"/>
 </p>
 
-### `> things i've built`
-
-| | |
-|---|---|
-| **Search engine model** | Boolean retrieval, inverted index, cosine-similarity ranking (Python, NLP) |
-| **Blockchain consensus study** | Simulated PBFT and Proof of Stake, state machine replication, multisig wallets |
-| **C++ Base64 utility** | Encoder/decoder with variadic templates and bitwise optimisations |
-
-<p align="center"><sub>always learning · reach out if you're building something with streams, search or agents</sub></p>
+<p align="center"><sub>if you read this far, we should probably build something together</sub></p>
