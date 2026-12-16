@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#101826"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.85" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.1" cy="1" r="0.6">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="0.55" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="840" height="280" rx="18"/></clipPath>
+    <style>
+      .glow { animation: drift 9s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translate(0,0); } to { transform: translate(-40px,18px); } }
+      .line { opacity: 0; animation: cycle 12s infinite; }
+      .l2 { animation-delay: 4s; }
+      .l3 { animation-delay: 8s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(6px); }
+        4%, 30% { opacity: 1; transform: translateY(0); }
+        34%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; transform-origin: 792px 232px; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="840" height="280" fill="url(#bg)"/>
+    <rect width="840" height="280" fill="url(#grid)" opacity="0.55"/>
+    <rect class="glow" width="900" height="300" fill="url(#glowA)"/>
+    <rect width="840" height="280" fill="url(#glowB)"/>
+
+    <!-- window chrome -->
+    <circle cx="34" cy="30" r="6" fill="#f87171"/>
+    <circle cx="54" cy="30" r="6" fill="#fbbf24"/>
+    <circle cx="74" cy="30" r="6" fill="#34d399"/>
+    <text x="420" y="35" text-anchor="middle" font-size="13" fill="#64748b">~/mayankag15</text>
+
+    <text x="48" y="92" font-size="15" fill="#67e8f9">$ whoami</text>
+    <text x="46" y="148" font-size="50" font-weight="700" fill="url(#name)" letter-spacing="-1">Mayank Aggarwal</text>
+    <text x="48" y="182" font-size="16" fill="#94a3b8">Software engineer · data pipelines · distributed systems · AI agents</text>
+
+    <!-- rotating line -->
+    <text x="48" y="238" font-size="16" fill="#e2e8f0">
+      <tspan fill="#a78bfa">&gt;</tspan>
+    </text>
+    <g font-size="16" fill="#e2e8f0">
+      <text class="line" x="68" y="238">streaming 200K+ events/day through Kafka into Postgres</text>
+      <text class="line l2" x="68" y="238">turning raw JSON into clean Parquet with PySpark</text>
+      <text class="line l3" x="68" y="238">contributing to open source: search, Kafka, AI agents, C++</text>
+    </g>
+
+    <circle class="dot" cx="792" cy="232" r="5" fill="#34d399"/>
+    <text x="780" y="237" text-anchor="end" font-size="12" fill="#34d399">open to SDE roles</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="279" rx="18" fill="none" stroke="#1f2a3a"/>
+</svg>
